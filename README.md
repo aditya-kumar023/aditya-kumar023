@@ -25,7 +25,7 @@ Welcome to my GitHub profile! 🚀
 - Contribute to open-source projects
 
 ## 🤝 Connect With Me
-- linkedin: @aditya-kumar024
+- linkedin: https://www.linkedin.com/in/aditya-kumar024
 - GitHub: [@aditya-kumar023](https://github.com/aditya-kumar023)
 - Gmail: imakr023@gmail.com
 ---
