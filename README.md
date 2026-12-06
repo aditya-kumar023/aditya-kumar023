@@ -7,14 +7,15 @@ Welcome to my GitHub profile! 🚀
 
 ## 🙋 About Me
 - 💻 Passionate about building modern and responsive web applications.
-- 🌱 Currently learning Full Stack Development
 - 🤖 Interested in Artificial Intelligence
 - 💻 Exploring web development and coding
 - 🎯 Building projects and improving my skills
+- 🌱 Currently learning Frontend Development
+- 📍 Uttar Pradesh, India
 
 ## 🛠️ Skills I'm Learning
-- HTML
-- CSS
+- HTML5
+- CSS3
 - JavaScript
 - React.js
 - Git & GitHub
